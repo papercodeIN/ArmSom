@@ -26,6 +26,18 @@
 
 ---
 
+### 📥 Download Center
+
+Every OS image and flashing tool in one place — **[download.md](download.md)**.
+
+| Download | Direct link |
+|---|---|
+| ArmSoM Sige1 OS images | [os-sige1](https://github.com/papercodeIN/ArmSom/releases/tag/os-sige1) |
+| ArmSoM Forge1 OS images | [os-forge1](https://github.com/papercodeIN/ArmSom/releases/tag/os-forge1) |
+| Software & flashing tools | [software-tools](https://github.com/papercodeIN/ArmSom/releases/tag/software-tools) |
+
+---
+
 ```
 sudo apt update
 sudo apt install -y git gcc g++ make libncurses5-dev libssl-dev bc bison flex build-essential libncursesw5-dev device-tree-compiler libglib2.0-dev wget cpio unzip rsync file python3 bc build-essential libncurses5-dev libncursesw5-dev make bc bison flex
